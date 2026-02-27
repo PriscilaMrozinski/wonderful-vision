@@ -6,7 +6,7 @@ A proposta do projeto é estudar a criação de um sistema capaz de capturar ima
 
 Atualmente, o projeto encontra-se em uma fase inicial de testes via navegador, onde a captura da imagem é feita manualmente, permitindo a validação das tecnologias, linguagens e integrações utilizadas.
 
-O desenvolvimento do sistema tem como finalidade a experimentação e consolidação de conceitos técnicos, incluindo integração de APIs, comunicação entre sistemas, processamento de imagens e acessibilidade digital.
+O desenvolvimento do sistema tem como finalidade a experimentação e consolidação de conceitos técnicos, incluindo integração de APIs, comunicação entre sistemas, processamento de imagens e acessibilidade digital.   
 
 ---
 
@@ -34,56 +34,34 @@ Integrando reconhecimento de imagens com conversão de texto em fala.
 
 ---
 
-## 📂 Estrutura do projeto
-
-```text
-vision/
-│
-├── app.py
-├── tts.py
-├── templates/
-│   └── index.html
-├── .gitignore
-
-
-
 ## Como executar o projeto
 
-#Passo 1: Abra a pasta vision no VS Code ou pelo terminal: cd Documents/Fatec/vision
+**Passo 1:**
+Abra a pasta vision no VS Code ou pelo terminal: cd Documents/Fatec/vision
 
-#Passo 2:  Criar ambiente virtual (opcional)
-python -m venv venv
-
+**Passo 2:**
+Criar ambiente virtual (opcional): python -m venv venv
 Ativar: source venv/Scripts/activate
 
-#Passo 3:  Instalar dependências:
-pip install flask openai pyttsx3
+**Passo 3:**
+Instalar dependências: pip install flask openai pyttsx3
 
+**Passo 4:**
+Configurar a OpenAI API Key
+Defina a variável de ambiente: export OPENAI_API_KEY="sua_api_key_aqui"
 
-#Passo 4: Configurar a OpenAI API Key
+**Como gerar a chave:**
+1. Acesse: https://platform.openai.com  
+2. Clique em **View API keys**  
+3. Clique em **Create new secret key**  
+4. A chave será gerada no formato `sk-xxxxxxxx`  
+⚠️ **Importante:** nunca subir a chave da sua API no GitHub.
 
-Defina a variável de ambiente:
-
-export OPENAI_API_KEY="sua_api_key_aqui"
-
-Gerar a chave
-Acesse: https://platform.openai.com
-
-Clique em View API keys
-Clique em Create new secret key
-Gerará o código iniciando por sk-xxxxxxxx
-Copie e cole no código.
-
-Importante! Nunca subir a chave da sua API no GITHUB
-
-
-#Passo 5: Executar o servidor
-python app.py
-
+**Passo 5:**
+Executar o servidor: python app.py
 Acesse o navegador.
 
+---
 
-
-
-## Bons estudos!
+#### “Happy coding!”
 
